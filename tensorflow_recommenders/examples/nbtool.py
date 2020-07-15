@@ -15,6 +15,7 @@
 # Lint-as: python3
 """Tools for cleaning and testing notebooks."""
 
+import utils.session
 import glob
 import os
 import subprocess
