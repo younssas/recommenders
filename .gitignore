@@ -1,2 +1,4 @@
 *~
 *.pyc
+config.bat
+node_modules
